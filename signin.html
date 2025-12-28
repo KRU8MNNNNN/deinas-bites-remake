@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>Sign In - Deina's Bites</title>
+</head>
+
+<body>
+
+    <header class="top">
+        <h1 class="maintit">Deina's Bites</h1>
+
+        <div class="headericons">
+            <img src="https://img.icons8.com/ios-glyphs/30/search--v1.png" class="icon">
+            <img src="https://img.icons8.com/ios-glyphs/30/user-male-circle.png" class="icon">
+            <span class="login"><a href="signin.html">Log In</a></span>
+
+            <div class="bag">
+                <img src="https://img.icons8.com/ios-glyphs/30/shopping-bag.png" class="icon">
+                <span class="bagnumber">0</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="menubar">
+        <ul class="leftmenu">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="#">SHOP</a></li>
+            <li><a href="#">ABOUT ME</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+
+        <ul class="rightmenu">
+            <li><a href="#">INSTAGRAM</a></li>
+            <li><a href="#">FACEBOOK</a></li>
+            <li><a href="#">YOUTUBE</a></li>
+        </ul>
+    </nav>
+
+    <main class="signin-page">
+        <div class="signin-container">
+            <div class="signin-left">
+                <h2>Welcome Back</h2>
+                <p class="signin-subtitle">Sign in to your account to access your orders, saved items, and exclusive
+                    offers.</p>
+
+                <div class="signin-image">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Deina's Bites Pastries">
+                </div>
+
+                <div class="signin-benefits">
+                    <h3>Benefits of an account:</h3>
+                    <ul>
+                        <li>Track your orders</li>
+                        <li>Save favorite items</li>
+                        <li>Faster checkout</li>
+                        <li>Exclusive member discounts</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="signin-right">
+                <div class="signin-form-container">
+                    <div class="form-header">
+                        <h2>Sign In</h2>
+                        <p>Enter your details to access your account</p>
+                    </div>
+
+                    <form class="signin-form" id="signinForm">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            <span class="input-icon">✉️</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password *</label>
+                            <input type="password" id="password" name="password" placeholder="Enter your password"
+                                required>
+                            <span class="input-icon">🔒</span>
+                            <button type="button" class="toggle-password" id="togglePassword">👁️</button>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="remember-me">
+                                <input type="checkbox" name="remember">
+                                <span>Remember me</span>
+                            </label>
+
+                            <a href="#" class="forgot-password">Forgot password?</a>
+                        </div>
+
+                        <button type="submit" class="signin-btn">SIGN IN</button>
+
+                        <div class="signin-divider">
+                            <span>or</span>
+                        </div>
+
+                        <button type="button" class="social-btn google-btn">
+                            <img src="https://img.icons8.com/color/16/000000/google-logo.png" alt="Google">
+                            Continue with Google
+                        </button>
+
+                        <button type="button" class="social-btn facebook-btn">
+                            <img src="https://img.icons8.com/color/16/000000/facebook.png" alt="Facebook">
+                            Continue with Facebook
+                        </button>
+                    </form>
+
+                    <div class="signin-footer">
+                        <p>Don't have an account? <a href="#" class="signup-link">Sign up here</a></p>
+                        <p class="terms">By signing in, you agree to our <a href="#">Terms of Service</a> and <a
+                                href="#">Privacy Policy</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+
+        <div class="footercolumns">
+
+            <div class="footercol">
+                <h3>SHOP:</h3>
+                <a href="#">About</a>
+                <a href="#">FAQ</a>
+                <a href="#">Shipping / Pick Up</a>
+                <a href="#">Store Policy</a>
+                <a href="#">Contact Me</a>
+            </div>
+
+            <div class="footercol">
+                <h3>OPENING HOURS:</h3>
+                <p>Mon - Fri: 7am - 10pm</p>
+                <p>Saturday: 8am - 10pm</p>
+                <p>Sunday: 8am - 11pm</p>
+            </div>
+
+            <div class="footercol">
+                <h3>ADDRESS:</h3>
+                <p>500 Terry Francine Street</p>
+                <p>San Francisco, CA 94158</p>
+                <p>Tel: 123-456-7890</p>
+            </div>
+
+            <div class="footercol">
+                <h3>GET IT FRESH:</h3>
+
+                <label>Enter your email here *</label>
+                <input type="email" class="emailinput">
+
+                <label class="checkwrap">
+                    <input type="checkbox">
+                    Yes, subscribe me to your newsletter. *
+                </label>
+
+                <button class="subscribebtn">SUBSCRIBE NOW</button>
+            </div>
+
+        </div>
+
+        <div class="footerbottom">
+            <p>© 2035 by Deina's Bites. Powered and secured by <a href="#">Wix</a></p>
+
+            <div class="footersocials">
+                <img src="https://img.icons8.com/ios-glyphs/30/facebook-circled.png">
+                <img src="https://img.icons8.com/ios-glyphs/30/instagram-new.png">
+                <img src="https://img.icons8.com/ios-glyphs/30/youtube-play.png">
+            </div>
+        </div>
+
+    </footer>
+
+    <script>
+        // Toggle password visibility
+        document.getElementById('togglePassword').addEventListener('click', function () {
+            const passwordInput = document.getElementById('password');
+            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+            passwordInput.setAttribute('type', type);
+            this.textContent = type === 'password' ? '👁️' : '🙈';
+        });
+
+        // Form submission
+        document.getElementById('signinForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+
+            // Basic validation
+            if (!email || !password) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+
+            // In a real application, you would send this to a server
+            console.log('Sign in attempt with:', { email, password });
+
+            // Show success message
+            alert('Welcome back! Redirecting to your account...');
+
+            // In a real application, you would redirect to the user's dashboard
+            // window.location.href = 'account.html';
+        });
+    </script>
+
+</body>
+
+</html>
